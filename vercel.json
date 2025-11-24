@@ -15,10 +15,5 @@
   "env": {
     "FLASK_ENV": "production",
     "FLASK_DEBUG": "False"
-  },
-  "functions": {
-    "wsgi.py": {
-      "maxDuration": 10
-    }
   }
 }

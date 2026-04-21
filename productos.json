@@ -1,135 +1,135 @@
 [
     {
         "nombre": "Glucosamina con Chondrointin x 60",
-        "precio": 7.81
+        "precio": 7.76
     },
     {
         "nombre": "Ñame Salvaje 450mg x 60",
-        "precio": 5.09
+        "precio": 7.09
     },
     {
         "nombre": "Centella Asiatica 300mg x 60",
-        "precio": 5.09 
+        "precio": 7.06
     },
     {
         "nombre": "Castaña de India 300mg x 60",
-        "precio": 5.09
+        "precio": 7.19
     },
     {
         "nombre": "Cartilago de Tiburon 500mg x 60",
-        "precio": 5.84
+        "precio": 7.62
     },
     {
         "nombre": "Calcio Magnesio y Zinc + Vit D x 60",
-        "precio": 7.1
+        "precio": 9.13
     },
     {
         "nombre": "Multivitaminico con Hierro x 60",
-        "precio": 7.59
+        "precio": 9.46
     },
     {
         "nombre": "Calcio 600mg + Vit D x 60",
-        "precio": 6.15
+        "precio": 9.03
     },
     {
         "nombre": "Omega 3 x 60",
-        "precio": 7.74
+        "precio": 9.13
     },
     {
         "nombre": "Colageno + Vit C x 60",
-        "precio": 5.76
+        "precio": 7.07
     },
     {
         "nombre": "Cascara sagrada 450 x 60",
-        "precio": 5.69
+        "precio": 7.1
     },
     {
         "nombre": "Omega 3, 6, 9 x 60",
-        "precio": 7.74
+        "precio": 8.69
     },
     {
         "nombre": "Vit C con Rose Hips x 60",
-        "precio": 6.68
+        "precio": 10.13
     },
     {
         "nombre": "Vitamina E 400 UI x 60",
-        "precio": 7.15
+        "precio": 9.08
     },
     {
         "nombre": "Spirulina 500mg x 60",
-        "precio": 5.61
+        "precio": 7.04
     },
     {
         "nombre": "Centella + Alcachofa x 60",
-        "precio": 4.64
+        "precio": 6.82
     },
     {
         "nombre": "Maca x 60",
-        "precio": 5.09
+        "precio": 7.14
     },
     {
         "nombre": "Uña de gato x 60",
-        "precio": 5.09
+        "precio": 7.59
     },
     {
         "nombre": "Saw Palmeto x 60",
-        "precio": 5.09
+        "precio": 7.31
     },
     {
         "nombre": "Gingo Bilova 450mg x 60",
-        "precio": 5.09
+        "precio": 7.09
     },
     {
         "nombre": "Vitamina E UI + Selenio x 60",
-        "precio": 10.3
+        "precio": 9.76
     },
     {
         "nombre": "Complejo B x 60",
-        "precio": 8.56
+        "precio": 9.85
     },
     {
         "nombre": "Adegalzante (DIET) Silueta x 60",
-        "precio": 4.71
+        "precio": 6.38
     },
     {
         "nombre": "Focus + Piña x 60",
-        "precio": 4.1
+        "precio": 6.21
     },
     {
         "nombre": "Higado San x 60",
-        "precio": 5.09
+        "precio": 6.96
     },
     {
         "nombre": "Mapurite x 60",
-        "precio": 4.15
+        "precio": 6.21
     },
     {
         "nombre": "Cola de caballo x 60",
-        "precio": 4.15
+        "precio": 6.21
     },
     {
         "nombre": "Alcachofa x 60",
-        "precio": 4.15
+        "precio": 6.21
     },
     {
         "nombre": "Quinchoncho x 60",
-        "precio": 4.15
+        "precio": 6.21
     },
     {
         "nombre": "Sabila x 60",
-        "precio": 4.25
+        "precio": 6.21
     },
     {
         "nombre": "L - Carnitina 300mg x 60",
-        "precio": 8.79
+        "precio": 7.31
     },
     {
         "nombre": "Melatonina 3mg x 60",
-        "precio": 8.11
+        "precio": 9.82
     },
     {
         "nombre": "Noni x 60",
-        "precio": 4.15
+        "precio": 6.18
     },
     {
         "nombre": "Magnesio 100 mg x 30",
@@ -137,6 +137,38 @@
     },
     {
         "nombre": "Creatina Monohidratada 200Mesh x 120",
-        "precio": 7.74
+        "precio": 8.86
+    },
+    {
+        "nombre": "Citrato de Magnesio x 60",
+        "precio": 6.45
+    },
+    {
+        "nombre": "Ashwagandha 500 mg x 120",
+        "precio": 10.34
+    },
+    {
+        "nombre": "Biotin 10000 mcg x 120",
+        "precio": 7.91
+    },
+    {
+        "nombre": "Citrato de Magnesio 500 mg x 120",
+        "precio": 12.27
+    },
+    {
+        "nombre": "Curcuma (Turmeric) x 120",
+        "precio": 8.53
+    },
+    {
+        "nombre": "L - Carnitina 350 mg x 120",
+        "precio": 12.38
+    },
+    {
+        "nombre": "Resveratrol 150 mg + NAD 350 mg x 120",
+        "precio": 35.58
+    },
+    {
+        "nombre": "Resveratrol 500 mg x 120",
+        "precio": 14.81
     }
 ]
